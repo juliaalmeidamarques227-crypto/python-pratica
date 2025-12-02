@@ -1,0 +1,42 @@
+# #crie uma função que receba um nome e printe "Olá, nome"
+# def saudacao(nome):
+#     print("Olá,", nome)
+    
+# #chamando a função com o nome "Ana"
+# saudacao("Ana")
+
+#função que receba dois números e retorne a soma
+
+# def soma(a, b):
+#     return a + b
+
+# # #chamando a função e guardando o resultado
+# # resultado = soma(5, 3)
+# # print("A soma é:", resultado)
+
+# #função que receba *args e mostre todos os valores
+# def mostrar_valores(*args):
+#     # Imprime todos os valores passados e separados por espaço
+#     for valor in args:
+#         print(valor, end=" ")
+#     print()  # para pular linha depois da impressão
+
+# # Chamando a função com vários valores
+# mostrar_valores(1, 2, 3, 4, 5)
+
+#crie uma função que receba **kwargs e mostre apenas as chaves
+# def mostrar_chaves(**kwargs):
+#     # Percorre cada chave e imprime
+#     for chave in kwargs.keys():
+#         print(chave)
+
+#chamando a função com alguns valores nomeados
+#mostrar_chaves(nome="Julia", idade=20, cidade="Rio")
+
+#crie uma função lambda que multiplique um número por 10
+
+multiplicar_por_10 = lambda x: x * 10
+
+# Chamando a função lambda
+resultado = multiplicar_por_10(5)
+print("Resultado:", resultado)
